@@ -1,0 +1,8 @@
+{
+  "appId": "com.yafa.orthoincome",
+  "appName": "دخل العظام اليومي",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
